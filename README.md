@@ -1,4 +1,4 @@
 # LTY
-Email: your-email@example.com
+Email: Lty050518@mails.ccnu.edu.cn
 
 This is my personal homepage.
